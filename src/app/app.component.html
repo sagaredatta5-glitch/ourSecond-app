@@ -94,6 +94,107 @@
           </tr>
         </tbody>
       </table>
+
+      <h1 class="bg-danger text-center">Companies Table</h1>
+      <table class="table table-bordered">
+        <thead>
+          <tr class="font-weight-bold">
+            <th>Sr No</th>
+            <th>Name</th>
+            <th>location</th>
+            <th>employees</th>
+            <th>domain</th>
+            <th class="text-center">Edit</th>
+            <th class="text-center">Remove</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let comp of companies; let i = index">
+            <td>{{i+1}}</td>
+            <td>{{comp.name}}</td>
+            <td>{{comp.location}}</td>
+            <td>{{comp.employees}}</td>
+            <td>{{comp.domain}}</td>
+            <td class="text-center">
+
+              <button mat-fab color="primary">
+          <mat-icon>edit</mat-icon>
+        </button>
+            </td>
+            <td class="text-center"><button mat-fab color="warn">
+          <mat-icon>delete</mat-icon>
+        </button></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h1 class="bg-danger text-center">Products Table</h1>
+      <table class="table table-bordered">
+        <thead>
+          <tr class="font-weight-bold">
+            <th>Sr No</th>
+            <th>Name</th>
+            <th>price</th>
+            <th>category</th>
+            <th>inStock</th>
+            <th class="text-center">Edit</th>
+            <th class="text-center">Remove</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let pro of products; let i = index">
+            <td>{{i+1}}</td>
+            <td>{{pro.name}}</td>
+            <td>{{pro.price}}</td>
+            <td>{{pro.category}}</td>
+            <td>{{pro.inStock}}</td>
+            <td class="text-center">
+
+              <button mat-fab color="primary">
+          <mat-icon>edit</mat-icon>
+        </button>
+            </td>
+            <td class="text-center"><button mat-fab color="warn">
+          <mat-icon>delete</mat-icon>
+        </button></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h1 class="bg-danger text-center">Mobiles Table</h1>
+      <table class="table table-bordered">
+        <thead>
+          <tr class="font-weight-bold">
+            <th>Sr No</th>
+            <th>brand</th>
+            <th>model</th>
+            <th>price</th>
+            <th>storage</th>
+            <th>available</th>
+            <th class="text-center">Edit</th>
+            <th class="text-center">Remove</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let mob of mobiles; let i = index">
+            <td>{{i+1}}</td>
+            <td>{{mob.brand}}</td>
+            <td>{{mob.model}}</td>
+            <td>{{mob.price}}</td>
+            <td>{{mob.storage}}</td>
+            <td>{{mob.available}}</td>
+            <td class="text-center">
+
+              <button mat-fab color="primary">
+          <mat-icon>edit</mat-icon>
+        </button>
+            </td>
+            <td class="text-center"><button mat-fab color="warn">
+          <mat-icon>delete</mat-icon>
+        </button></td>
+          </tr>
+        </tbody>
+      </table>
     </div>
   </div>
 </div>
